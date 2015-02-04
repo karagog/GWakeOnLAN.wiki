@@ -1,0 +1,3 @@
+Welcome to the GWakeOnLAN wiki!
+
+This is a old project that I started as a young software developer, just trying to learn network packets and databases and such. I don't use Wake-On-LAN anymore since I no longer work in IT, so I stopped working on this project long ago, but I figured I'd make the project available to others if they want to use it as a starting point for a better, cross-platform solution.
